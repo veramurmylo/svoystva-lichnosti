@@ -1,0 +1,1 @@
+# svoystva-lichnosti
